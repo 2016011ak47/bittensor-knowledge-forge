@@ -1,4 +1,10 @@
-# Knowledge Forge 子网模拟器（W1 MVP）
+# Knowledge Forge（KNOW）—— Bittensor 知识产品质量验证子网
+
+> 参赛：Proof of Intelligence: AI 创新设计挑战赛 @muShenZhen 2026-12-13（赛道一：构建子网）
+> 提案全文：[docs/proposal.md](docs/proposal.md)
+> 团队：赖衡（单人）
+
+## W1 模拟器（本仓库代码）
 
 把「AI 知识产品的生产与质量验证」做成 Bittensor 子网激励市场的最小可运行原型。
 
@@ -65,3 +71,4 @@ knowledge-forge-sim/
 - [ ] W2 接 Bittensor 测试网：btcli 注册 + 1 个 epoch 的 set_weights
 - [ ] W3 3 个种子验证者 + 人类抽检 5% 校准
 - [ ] W4 上线 3 类任务（拆解 / 互证 / 图谱）+ 100 工件
+
