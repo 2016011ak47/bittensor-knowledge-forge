@@ -72,3 +72,21 @@ knowledge-forge-sim/
 - [ ] W3 3 个种子验证者 + 人类抽检 5% 校准
 - [ ] W4 上线 3 类任务（拆解 / 互证 / 图谱）+ 100 工件
 
+
+## 桥接：造书引擎（书）→ 工件
+
+```bash
+python demo_bridge.py <chapter.html>
+```
+
+用真实章节（伊比利亚第 1 章）跑通「书 → 工件 → L1/L2 → Yuma」全链路：
+
+```
+book-engine chapter01-c1  引用命中 1.00 | L1 ✓ | Q 0.960 | s 0.960
+book-engine chapter01-c2  引用命中 1.00 | L1 ✓ | Q 0.925 | s 0.925
+book-engine chapter01-c3  引用命中 1.00 | L1 ✓ | Q 0.937 | s 0.937
+```
+
+- `bridge/book_to_artifact.py`：章节 HTML → 工件 JSON（启发式演示；生产版由 LLM 生成）
+- `demo_bridge.py`：端到端验收脚本
+- 详见提案 §2.5「与造书引擎的接口」
